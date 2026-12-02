@@ -41,7 +41,7 @@ export const site = {
   },
 
   /** Square image in /public/img/. Set to null to hide the portrait. */
-  portrait: '/img/portrait.svg' as string | null,
+  portrait: '/img/portrait.jpg' as string | null,
 
   /** Small mono line under the portrait. Set either to null to hide. */
   location: 'Longmont, Colorado' as string | null,

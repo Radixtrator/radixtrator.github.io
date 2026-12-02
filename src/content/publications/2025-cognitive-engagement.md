@@ -14,8 +14,7 @@ venue: "Proceedings of the Human Factors and Ergonomics Society Annual Meeting"
 short: "HFES"
 year: 2025
 detail: "Vol. 69, No. 1, pp. 1435–1440"
-# Drop an image at public/img/pubs/2025-cognitive-engagement.jpg and uncomment:
-# thumb: "/img/pubs/2025-cognitive-engagement.jpg"
+thumb: "/img/pubs/2025-cognitive-engagement.jpg"
 order: 4
 links:
   - { label: "DOI", href: "https://doi.org/10.1177/10711813251363210" }
