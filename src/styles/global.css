@@ -186,9 +186,10 @@ h2 {
 }
 .brand {
   display: flex;
-  align-items: baseline;
-  gap: 0.7rem;
+  flex-direction: column;
+  gap: 0.1rem;
   min-width: 0;
+  line-height: 1.25;
   color: var(--fg);
 }
 .brand:hover {
@@ -860,6 +861,9 @@ h2 {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
+  /* Headroom for the hover lift: overflow-x: auto also clips vertically,
+     so without it the raised card loses its top border. */
+  padding-top: 4px;
   padding-bottom: 0.4rem;
   /* Bleed to the viewport edge on small screens so cards peek. */
   margin-inline: calc(var(--pad) * -1);

@@ -4,13 +4,18 @@ import { site } from '../data/site';
 // Over the splash the bar is invisible and inert; it fades in once the
 // splash is scrolled past. Without a splash it is simply always visible.
 const overSplash = site.splash.enabled;
+
+// "UX Researcher · <credentials>". The rest of the tagline is dropped here to
+// keep the bar on one line; the splash and About section still show it.
+const [role] = site.tagline.split(' · ');
+const headerTag = [role, site.credentials].filter(Boolean).join(' · ');
 ---
 
 <header class={`hdr${overSplash ? ' hdr--veiled' : ''}`} id="siteHeader">
   <div class="shell hdr__in">
     <a class="brand" href="#top">
       <span class="brand__name">{site.name}</span>
-      <span class="brand__tag">{site.tagline}</span>
+      <span class="brand__tag">{headerTag}</span>
     </a>
 
     <button
