@@ -20,7 +20,7 @@ export const site = {
   name: 'Lucas Plabst',
   /** One line under your name. Keep it short. */
   tagline: 'UX Researcher · Augmented Reality & HCI',
-  /** Degrees, shown in the header bar after the role (first tagline segment). */
+  /** Degrees, shown on the splash as a line under the tagline. */
   credentials: 'Dr. rer. nat. & PhD in Computer Science',
   /** Meta description for search engines and link previews. */
   description:

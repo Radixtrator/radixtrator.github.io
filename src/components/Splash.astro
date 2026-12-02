@@ -9,6 +9,7 @@ import { site } from '../data/site';
     <p class="splash__eyebrow">{site.splash.eyebrow}</p>
     <h1 class="splash__name">{site.name}</h1>
     <p class="splash__tag">{site.tagline}</p>
+    {site.credentials && <p class="splash__tag splash__creds">{site.credentials}</p>}
   </div>
 
   <a class="splash__cue" href="#about" aria-label="Scroll to content">

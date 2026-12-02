@@ -186,10 +186,9 @@ h2 {
 }
 .brand {
   display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
+  align-items: baseline;
+  gap: 0.7rem;
   min-width: 0;
-  line-height: 1.25;
   color: var(--fg);
 }
 .brand:hover {
@@ -363,6 +362,10 @@ h2 {
   letter-spacing: 0.03em;
   color: var(--accent);
 }
+.splash__creds {
+  margin-top: 0.45rem;
+  color: var(--fg-dim);
+}
 
 /* The three splash lines rise in sequence on load. */
 @media (prefers-reduced-motion: no-preference) {
@@ -381,6 +384,9 @@ h2 {
   }
   .splash__tag {
     animation-delay: 0.36s;
+  }
+  .splash__creds {
+    animation-delay: 0.48s;
   }
   /* The cue is centred with translateX(-50%), so it needs its own keyframes
      — the shared `rise` ends at `transform: none` and would drop the offset. */
