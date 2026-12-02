@@ -16,8 +16,7 @@ short: "arXiv"
 year: 2026
 detail: "arXiv:2605.06909"
 badge: "Preprint"
-# Drop an image at public/img/pubs/2026-fnirs-workload.jpg and uncomment:
-# thumb: "/img/pubs/2026-fnirs-workload.jpg"
+thumb: "/img/pubs/2026-fnirs-workload.jpg"
 order: 0
 links:
   - { label: "arXiv", href: "https://arxiv.org/abs/2605.06909" }

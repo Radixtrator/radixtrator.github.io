@@ -8,8 +8,7 @@ venue: "ACM SIGGRAPH International Conference on Virtual-Reality Continuum and i
 short: "VRCAI"
 year: 2024
 detail: "pp. 1–8"
-# Drop an image at public/img/pubs/2024-brain-lesion-vr.jpg and uncomment:
-# thumb: "/img/pubs/2024-brain-lesion-vr.jpg"
+thumb: "/img/pubs/2024-brain-lesion-vr.jpg"
 order: 2
 links:
   - { label: "DOI", href: "https://doi.org/10.1145/3703619.3706035" }

@@ -15,8 +15,7 @@ short: "arXiv"
 year: 2025
 detail: "arXiv:2507.20943"
 badge: "Preprint"
-# Drop an image at public/img/pubs/2025-vr-training-instructions.jpg and uncomment:
-# thumb: "/img/pubs/2025-vr-training-instructions.jpg"
+thumb: "/img/pubs/2025-vr-training-instructions.jpg"
 order: 3
 links:
   - { label: "arXiv", href: "https://arxiv.org/abs/2507.20943" }
