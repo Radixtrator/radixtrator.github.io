@@ -75,6 +75,17 @@ const initials = (t: string) =>
                       <h3 class="pub__title">
                         {href ? <a href={href}>{p.data.title}</a> : p.data.title}
                         {p.data.badge && <span class="badge">{p.data.badge}</span>}
+                        {p.data.award && (
+                          <span class="badge badge--award">
+                            <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true">
+                              <path
+                                fill="currentColor"
+                                d="M4 1h8v1.5h2.5V5a3 3 0 0 1-3 3h-.2A4 4 0 0 1 9 10.4V12h2v1.5H5V12h2v-1.6A4 4 0 0 1 4.7 8h-.2a3 3 0 0 1-3-3V2.5H4V1Zm0 3H3v1a1.5 1.5 0 0 0 1 1.4V4Zm8 0v2.4A1.5 1.5 0 0 0 13 5V4h-1Z"
+                              />
+                            </svg>
+                            {p.data.award}
+                          </span>
+                        )}
                       </h3>
 
                       <p class="pub__authors">

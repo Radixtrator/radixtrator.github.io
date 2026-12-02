@@ -1,0 +1,61 @@
+---
+import { getCollection } from 'astro:content';
+import { site } from '../data/site';
+
+const all = await getCollection('articles');
+all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+const years = [...new Set(all.map((a) => a.data.date.getUTCFullYear()))];
+
+const fmt = (d: Date) =>
+  d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+---
+
+{
+  all.length > 0 && (
+    <section class="shell" id="writing">
+      <div data-reveal>
+        <p class="eyebrow">
+          <span class="idx">03</span> Writing
+        </p>
+        <h2>Articles</h2>
+      </div>
+
+      <div style="margin-top:2.25rem">
+        {years.map((year) => {
+          const items = all.filter((a) => a.data.date.getUTCFullYear() === year);
+          return (
+            <div class="yearblock" data-reveal>
+              <div class="yearblock__year">{year}</div>
+              <div class="articles">
+                {items.map((a) => (
+                  <article>
+                    <h3 class="article__title">
+                      <a href={a.data.url} target="_blank" rel="noopener">
+                        {a.data.title}
+                        <svg class="ext" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
+                          <path d="M4 2h6v6M10 2 3 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      </a>
+                    </h3>
+                    <p class="pub__authors">
+                      {a.data.authors.map((n, i) => (
+                        <>
+                          {n === site.authorName ? <span class="me">{n}</span> : n}
+                          {i < a.data.authors.length - 1 ? ', ' : ''}
+                        </>
+                      ))}
+                    </p>
+                    <p class="pub__venue">
+                      {a.data.publisher} · {fmt(a.data.date)}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  )
+}

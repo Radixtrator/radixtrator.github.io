@@ -68,6 +68,7 @@ export const site = {
   nav: [
     { name: 'About', href: '#about' },
     { name: 'Publications', href: '#publications' },
+    { name: 'Writing', href: '#writing' },
     { name: 'Journey', href: '#journey' },
     { name: 'Contact', href: '#contact' },
   ],

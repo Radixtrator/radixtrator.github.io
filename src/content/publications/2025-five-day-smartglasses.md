@@ -9,6 +9,7 @@ venue: "ACM Symposium on Virtual Reality Software and Technology (VRST)"
 short: "VRST"
 year: 2025
 detail: "pp. 1–10"
+award: "Best Paper Nominee"
 thumb: "/img/pubs/2025-five-day-smartglasses.jpg"
 order: 1
 links:

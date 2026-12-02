@@ -35,6 +35,8 @@ const publications = defineCollection({
       .default([]),
     /** Optional badge, e.g. "Best Paper" or "Oral". */
     badge: z.string().optional(),
+    /** Optional award, e.g. "Best Paper Nominee". Shown as a gold badge. */
+    award: z.string().optional(),
     /** Lower numbers sort first within a year. */
     order: z.number().default(0),
   }),
@@ -59,4 +61,20 @@ const journey = defineCollection({
   }),
 });
 
-export const collections = { publications, journey };
+/**
+ * Articles and blog posts (e.g. MeasuringU). One markdown file per post in
+ * src/content/articles/. Listed newest first, grouped by year.
+ */
+const articles = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    /** Full author list, in order. Your own name is bolded automatically. */
+    authors: z.array(z.string()),
+    publisher: z.string(),
+    url: z.string().url(),
+  }),
+});
+
+export const collections = { publications, journey, articles };

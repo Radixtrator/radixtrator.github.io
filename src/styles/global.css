@@ -741,6 +741,49 @@ h2 {
   margin-left: 0.5rem;
   vertical-align: 2px;
 }
+.badge--award {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #f2c14e;
+  background: rgba(242, 193, 78, 0.1);
+  border-color: rgba(242, 193, 78, 0.45);
+}
+.badge--award svg {
+  flex: none;
+}
+
+/* Articles: a lighter list than publications, no thumbnails */
+.articles {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+.article__title {
+  font-size: 0.98rem;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  margin-bottom: 0.25rem;
+}
+.article__title a {
+  color: var(--fg);
+}
+.article__title a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+.article__title .ext {
+  display: inline-block;
+  margin-left: 0.3rem;
+  color: var(--fg-faint);
+  vertical-align: 1px;
+  transition: color var(--t), transform var(--t);
+}
+.article__title a:hover .ext {
+  color: var(--accent);
+  transform: translate(1px, -1px);
+}
 
 .pub__abstract {
   font-size: 0.87rem;
